@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KiuTechTALK 2026 | University Tech Event</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Progress Bar -->
+    <div class="progress-bar" id="progressBar"></div>
+
+    <!-- Fixed Header -->
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo">KiuTech<span>TALK</span></div>
+            
+            <div class="header-right">
+                <!-- Theme toggle button - always visible -->
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <i class="fas fa-sun"></i>
+                </button>
+                
+                <!-- Hamburger button - visible on mobile -->
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">☰</button>
+            </div>
+            
+            <!-- Navigation wrapper - contains nav only -->
+            <div class="nav-wrapper" id="navWrapper">
+                <nav class="nav">
+                    <ul>
+                        <li><a href="#home" class="nav-link">Home</a></li>
+                        <li><a href="#schedule" class="nav-link">Schedule</a></li>
+                        <li><a href="#speakers" class="nav-link">Speakers</a></li>
+                        <li><a href="#venue" class="nav-link">Venue</a></li>
+                        <li><a href="#register" class="nav-link">Register</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+
+    <main>
+        <!-- Hero Section with Background Image -->
+        <section id="home" class="hero">
+            <div class="container hero-content">
+                <h1>KiuTech<span>TALK</span> 2026</h1>
+                <p class="hero-subtitle">Empowering Tanzanian University Students with Digital Skills</p>
+                <div class="hero-details">
+                    <span><i class="fas fa-calendar-alt"></i> March 15–16, 2026</span>
+                    <span><i class="fas fa-map-marker-alt"></i> Kampala International University in Tanzania, Gongo la Mboto, Dar es Salaam</span>
+                </div>
+                <p class="hero-audience">Open to all university students in Tanzania – no tech background required!</p>
+                <!-- Countdown Timer -->
+                <div class="countdown" id="countdown">
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="days">00</span>
+                        <span class="countdown-label">DAYS</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="hours">00</span>
+                        <span class="countdown-label">HOURS</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="minutes">00</span>
+                        <span class="countdown-label">MINUTES</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="seconds">00</span>
+                        <span class="countdown-label">SECONDS</span>
+                    </div>
+                </div>
+                <a href="#register" class="btn btn-primary">Register Now</a>
+            </div>
+        </section>
+
+        <!-- Schedule Section -->
+        <section id="schedule" class="schedule">
+            <div class="container">
+                <h2 class="section-title">Event Schedule</h2>
+                <!-- Day Tabs - wider spacing -->
+                <div class="schedule-tabs">
+                    <button class="tab-button active" data-day="day1">Day 1 – March 15</button>
+                    <button class="tab-button" data-day="day2">Day 2 – March 16</button>
+                </div>
+                <!-- Day 1 Schedule -->
+                <div class="schedule-content" id="day1">
+                    <div class="schedule-item" data-time="09:00">
+                        <div class="time">09:00 – 10:00</div>
+                        <div class="session">
+                            <h3>Registration & Welcome Coffee</h3>
+                            <p>Location: KIUT Main Hall</p>
+                        </div>
+                    </div>
+                    <div class="schedule-item" data-time="10:00">
+                        <div class="time">10:00 – 11:30</div>
+                        <div class="session">
+                            <h3>Keynote: Artificial Intelligence & Machine Learning for Everyone</h3>
+                            <p>Prof. Davily E. Damio</p>
+                        </div>
+                    </div>
+                    <div class="schedule-item" data-time="11:30">
+                        <div class="time">11:30 – 13:00</div>
+                        <div class="session">
+                            <h3>Workshop: Introduction to Web Development</h3>
+                            <p>Elia M. Mtula</p>
+                        </div>
+                    </div>
+                    <div class="schedule-item" data-time="13:00">
+                        <div class="time">13:00 – 14:00</div>
+                        <div class="session">
+                            <h3>Lunch Break</h3>
+                            <p>Catering by KIUT Food Services</p>
+                        </div>
+                    </div>
+                    <div class="schedule-item" data-time="14:00">
+                        <div class="time">14:00 – 15:30</div>
+                        <div class="session">
+                            <h3>Panel: Database Management & Big Data in the Real World</h3>
+                            <p>Prof. Pierre T. Evance</p>
+                        </div>
+                    </div>
+                    <div class="schedule-item" data-time="15:30">
+                        <div class="time">15:30 – 17:00</div>
+                        <div class="session">
+                            <h3>Workshop: Cybersecurity Basics – Stay Safe Online</h3>
+                            <p>Ms. Clara Haule</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Day 2 Schedule -->
+                <div class="schedule-content hidden" id="day2">
+                    <div class="schedule-item" data-time="09:00">
+                        <div class="time">09:00 – 10:30</div>
+                        <div class="session">
+                            <h3>Workshop: Data Science & Visualization with Python</h3>
+                            <p>Prof. Grace A. Kimambo</p>
+                        </div>
+                    </div>
+                    <div class="schedule-item" data-time="10:30">
+                        <div class="time">10:30 – 12:00</div>
+                        <div class="session">
+                            <h3>Session: Cloud Computing & IoT – The Future is Connected</h3>
+                            <p>Dr. Michael S. Lugome</p>
+                        </div>
+                    </div>
+                    <div class="schedule-item" data-time="12:00">
+                        <div class="time">12:00 – 13:30</div>
+                        <div class="session">
+                            <h3>Workshop: Mobile App Development for Beginners</h3>
+                            <p>Mr. Abdul K. Rashid</p>
+                        </div>
+                    </div>
+                    <div class="schedule-item" data-time="13:30">
+                        <div class="time">13:30 – 14:30</div>
+                        <div class="session">
+                            <h3>Lunch Break</h3>
+                            <p>Networking with speakers</p>
+                        </div>
+                    </div>
+                    <div class="schedule-item" data-time="14:30">
+                        <div class="time">14:30 – 16:00</div>
+                        <div class="session">
+                            <h3>Session: IT Project Management – From Idea to Execution</h3>
+                            <p>Ms. Neema J. Mushi</p>
+                        </div>
+                    </div>
+                    <div class="schedule-item" data-time="16:00">
+                        <div class="time">16:00 – 17:00</div>
+                        <div class="session">
+                            <h3>Closing Ceremony & Certificate Distribution</h3>
+                            <p>KiuTechTALK Team</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Download Schedule Button -->
+                <div class="text-center" style="text-align: center; margin-top: 2rem;">
+                    <button class="btn btn-outline" id="downloadSchedule"><i class="fas fa-download"></i> Download Schedule (PDF)</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Speakers Section - All 8 speakers with full details -->
+        <section id="speakers" class="speakers">
+            <div class="container">
+                <h2 class="section-title">Featured Speakers</h2>
+                <div class="speakers-grid">
+                    <!-- Speaker 1: Prof. Davily E. Damio -->
+                    <div class="speaker-card">
+                        <img src="images/davily.jpg" alt="Prof. Davily E. Damio" class="speaker-photo">
+                        <h3>Prof. Davily E. Damio</h3>
+                        <p class="speaker-role">Professor of Computer Science</p>
+                        <p class="speaker-topic">Artificial Intelligence & Machine Learning</p>
+                        <div class="speaker-social">
+                            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <!-- Speaker 2: Prof. Pierre T. Evance -->
+                    <div class="speaker-card">
+                        <img src="images/piere.jpg" alt="Prof. Pierre T. Evance" class="speaker-photo">
+                        <h3>Prof. Pierre T. Evance</h3>
+                        <p class="speaker-role">Professor of Information Systems</p>
+                        <p class="speaker-topic">Database Management & Big Data</p>
+                        <div class="speaker-social">
+                            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <!-- Speaker 3: Elia M. Mtula -->
+                    <div class="speaker-card">
+                        <img src="images/elia.jpg" alt="Elia M. Mtula" class="speaker-photo">
+                        <h3>Elia M. Mtula</h3>
+                        <p class="speaker-role">Senior Web Developer</p>
+                        <p class="speaker-topic">Full‑Stack Web Development</p>
+                        <div class="speaker-social">
+                            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <!-- Speaker 4: Ms. Clara Haule -->
+                    <div class="speaker-card">
+                        <img src="images/clara.jpg" alt="Ms. Clara Haule" class="speaker-photo">
+                        <h3>Ms. Clara Haule</h3>
+                        <p class="speaker-role">Cybersecurity Analyst</p>
+                        <p class="speaker-topic">Network Security & Ethical Hacking</p>
+                        <div class="speaker-social">
+                            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <!-- Speaker 5: Prof. Grace A. Kimambo -->
+                    <div class="speaker-card">
+                        <img src="images/grace.jpg" alt="Prof. Grace A. Kimambo" class="speaker-photo">
+                        <h3>Prof. Grace A. Kimambo</h3>
+                        <p class="speaker-role">Professor of Data Science</p>
+                        <p class="speaker-topic">Data Visualization & Analytics</p>
+                        <div class="speaker-social">
+                            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <!-- Speaker 6: Dr. Michael S. Lugome -->
+                    <div class="speaker-card">
+                        <img src="images/Michael.jpg" alt="Dr. Michael S. Lugome" class="speaker-photo">
+                        <h3>Dr. Michael S. Lugome</h3>
+                        <p class="speaker-role">Senior Lecturer, Networking</p>
+                        <p class="speaker-topic">Cloud Computing & IoT</p>
+                        <div class="speaker-social">
+                            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <!-- Speaker 7: Mr. Abdul K. Rashid -->
+                    <div class="speaker-card">
+                        <img src="images/abduli.jpg" alt="Mr. Abdul K. Rashid" class="speaker-photo">
+                        <h3>Mr. Abdul K. Rashid</h3>
+                        <p class="speaker-role">Mobile App Developer</p>
+                        <p class="speaker-topic">Android & iOS Development</p>
+                        <div class="speaker-social">
+                            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <!-- Speaker 8: Ms. Neema J. Mushi -->
+                    <div class="speaker-card">
+                        <img src="images/neema.jpg" alt="Ms. Neema J. Mushi" class="speaker-photo">
+                        <h3>Ms. Neema J. Mushi</h3>
+                        <p class="speaker-role">IT Project Manager</p>
+                        <p class="speaker-topic">Agile Methodologies & Digital Transformation</p>
+                        <div class="speaker-social">
+                            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Venue Section with full details -->
+        <section id="venue" class="venue">
+            <div class="container">
+                <h2 class="section-title">Venue</h2>
+                <div class="venue-content">
+                    <div class="venue-info">
+                        <h3>Kampala International University in Tanzania (KIUT)</h3>
+                        <p><i class="fas fa-map-pin"></i> Kampala Road No. 2, Off Nyerere Road, Gongo la Mboto, Ilala City, Dar es Salaam, Tanzania</p>
+                        <p><i class="fas fa-globe"></i> 148-acre campus in Gongo la Mboto ward</p>
+                        <p><i class="fas fa-train"></i> Accessible via Nyerere Road, about 30 minutes from Dar es Salaam city center</p>
+                        <p><i class="fas fa-calendar-alt"></i> Established: 2009 | Full university status: 2017</p>
+                    </div>
+                    <div class="venue-map">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2539.618918978985!2d39.15288831525484!3d-6.886388995573313!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x18424d13344b3a4f%3A0x19c71a386c190b24!2sKampala%20International%20University%20in%20Tanzania!5e0!3m2!1sen!2stz!4v1647890123456!5m2!1sen!2stz" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+    
+    <div class="map-fallback" style="display: none; text-align: center; padding: 2rem; background: #f0f0f0; border-radius: 8px;">
+        <p><i class="fas fa-map-marker-alt" style="color: var(--accent-primary); font-size: 2rem;"></i></p>
+        <p>Kampala International University in Tanzania</p>
+        <p>Gongo la Mboto, Dar es Salaam</p>
+        <p><small>Map unavailable offline. Please connect to internet to view.</small></p>
+    </div>
+</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sponsors Section -->
+        <section id="sponsors" class="sponsors">
+            <div class="container">
+                <h2 class="section-title">Our Partners</h2>
+                <div class="sponsor-grid">
+                    <div class="sponsor-item"><i class="fas fa-building"></i> TANTRADE</div>
+                    <div class="sponsor-item"><i class="fas fa-university"></i> TCB</div>
+                    <div class="sponsor-item"><i class="fas fa-microphone"></i> Bongo FM</div>
+                    <div class="sponsor-item"><i class="fas fa-heart"></i> TAMSA KIUT</div>
+                    <div class="sponsor-item"><i class="fas fa-laptop-code"></i> KiuTechTALK</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Registration Section with full form -->
+        <section id="register" class="register">
+            <div class="container">
+                <h2 class="section-title">Register for KiuTechTALK 2026</h2>
+                <div class="register-content">
+                    <p>Fill the form below to secure your spot. Free entry for all Tanzanian university students!</p>
+                    <form id="registerForm" class="register-form">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="university">University/College *</label>
+                            <input type="text" id="university" name="university" placeholder="e.g., KIUT, UDSM, SUZA, etc." required>
+                        </div>
+                        <div class="form-group">
+                            <label for="program">Program of Study</label>
+                            <input type="text" id="program" name="program" placeholder="e.g., BIT, BSC, Engineering, etc.">
+                        </div>
+                        <div class="form-group">
+                            <label for="days">Which days will you attend?</label>
+                            <select id="days" name="days">
+                                <option value="both">Both Days</option>
+                                <option value="day1">Day 1 Only</option>
+                                <option value="day2">Day 2 Only</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Register Now</button>
+                        <p class="form-note">We'll send you a confirmation email with all details.</p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <p>&copy; 2026 KiuTechTALK. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
